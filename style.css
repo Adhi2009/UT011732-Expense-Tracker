@@ -1,0 +1,105 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.container {
+  width: 320px;
+  background: white;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.inc-exp h4 {
+  color: purple; 
+}
+
+.dark {
+  background: #222222;
+  color: white;
+}
+
+.dark .container {
+  background: #333;
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+.inc-exp {
+  display: flex;
+  justify-content: space-between;
+  background: #eee;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+#money-plus {
+  color:green;
+}
+
+#money-minus {
+  color: red;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fafafa;
+  margin: 5px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-right: 5px solid;
+  border-radius: 6px;
+}
+
+li.plus {
+  background: #d4f8d4;
+  color: green;
+}
+
+li.minus {
+  background: #ffd6d6;
+  color: red;
+}
+
+/* button separate fix */
+li button {
+  color: white;
+  border: none;
+  padding: 3px 7px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#toggle {
+  background: black;
+  margin-bottom: 10px;
+}
+
+#msg {
+  color: green;
+  text-align: center;
+  margin-top: 10px;
+}
